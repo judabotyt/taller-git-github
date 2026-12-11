@@ -1,0 +1,5 @@
+Mi primera práctica con Git y GitHub.
+Nombre: Yoshua Juda Avila Quitian
+Curso: Aplicaciones Open Source
+Fecha: 10/12/2026
+Estoy aprendiendo a usar control de versiones.
